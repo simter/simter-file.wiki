@@ -18,8 +18,7 @@ Name  | Description
 
 ```
 204 No Content
-Content-Type : application/json;charset=utf-8
-Location     : /{id}
+Location : /{id}
 ```
 
 Name  | Description
