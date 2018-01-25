@@ -4,7 +4,7 @@
 
 ```
 POST /
-Content-Type        : application/octet-stream
+Content-Type        : multipart/form-data
 Content-Length      : {len}
 Content-Disposition : attachment; filename="{file-name}.{ext}"
 ```
