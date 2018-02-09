@@ -1,7 +1,7 @@
 ### Request
 
 ```
-GET /file/{id}
+GET /attachment/{id}
 ```
 
 Name  | Description

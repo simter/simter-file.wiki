@@ -1,7 +1,7 @@
 ### Request
 
 ```
-GET /?page-no=:pageNo&page-size=:pageSize
+GET /attachment?page-no=:pageNo&page-size=:pageSize
 ```
 
 Name    | Description
