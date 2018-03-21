@@ -1,6 +1,6 @@
 **Http Interfaces**
-- [File Form](File-Form)
-- [File View](File-View)
+- [Attachment Form](Attachment-Form)
+- [Attachment View](Attachment-View)
 - [Download One File](Download-One-File)
 - [Upload One File](Upload-One-File)
 - [System Info](System-Info)
