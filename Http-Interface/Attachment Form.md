@@ -8,7 +8,7 @@ Name  | Description
 ------|-----------
 {id}  | 文件的唯一标识符
 
-### Response
+### Response (if found)
 
 ```
 200 OK
@@ -27,3 +27,9 @@ size    | 文件大小，单位字节
 uploadOn| 上传时间
 uploader| 上传者
 fileName| 文件名称，包含扩展名
+
+### Response (if not found)
+
+```
+404 Not Found
+```
