@@ -6,7 +6,7 @@
 POST /?puid={puid}&subgroup={subgroup}
 Content-Type        : application/octet-stream
 Content-Length      : {len}
-Content-Disposition : {fileName}
+Content-Disposition : {file-name}
 
 {file-data}
 ```
@@ -14,7 +14,7 @@ Content-Disposition : {fileName}
 Name  | Description
 ------|-----------
 {len} | 上传文件的大小，单位为字节
-{fileName} | 上传的文件名
+{file-name} | 上传的文件名
 {file-data} | 文件数据
 {puid} | 业务模块的唯一标识，可选，默认为 0
 {subgroup} | 业务模块的子分类，可选，默认为 0
