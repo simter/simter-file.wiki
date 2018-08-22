@@ -15,7 +15,7 @@ subgroup| 业务模块的子分类
 200 OK
 Content-Type : application/json;charset=utf-8
 
-[{id, path, name, ext, size, uploadOn, uploader, fileName}, ...]
+[{id, name, ext, size, uploadOn, uploader}, ...]
 ```
 默认按文件名称升序排序
 
