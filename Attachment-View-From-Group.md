@@ -16,7 +16,6 @@ subgroup| 业务模块的子分类
 Content-Type : application/json;charset=utf-8
 
 [{id, path, name, ext, size, uploadOn, uploader, fileName}, ...]
-
 ```
 默认按文件名称升序排序
 
