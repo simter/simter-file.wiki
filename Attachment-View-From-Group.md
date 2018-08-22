@@ -6,8 +6,8 @@ GET /parent/{puid}/{subgroup}
 
 Name    | Description
 --------|-----------
-puid    | 业务模块的唯一标识，可选，默认为 0
-subgroup| 业务模块的子分类，可选，默认为 0
+puid    | 业务模块的唯一标识
+subgroup| 业务模块的子分类
 
 ### Response
 
