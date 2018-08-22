@@ -14,7 +14,7 @@ Name  | Description
 200 OK
 Content-Type        : application/octet-stream
 Content-Length      : {len}
-Content-Disposition : attachment; filename="{file-name}.{ext}"
+Content-Disposition : inline; filename="{file-name}.{ext}"
 
 :FILE-DATA
 ```
