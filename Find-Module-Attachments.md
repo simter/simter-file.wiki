@@ -17,7 +17,7 @@ Content-Type : application/json;charset=utf-8
 
 [{id, name, ext, size, uploadOn, uploader}, ...]
 ```
-默认按文件名称升序排序
+默认按上传时间逆序排序
 
 Name    | Description
 --------|-----------
