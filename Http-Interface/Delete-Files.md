@@ -8,16 +8,18 @@ Name  | Description
 ------|-----------
 {ids} | 文件的唯一标识符，多个时用","分开
 
-### Response (if found)
+### Response
+
+删除成功返回：
 
 ```
 204 No Content
 ```
 
-### Response (if not found)
+如果是删除一个文件，但该文件不存在，则返回：
 
 ```
 404 Not Found
-
-ERROR-MESSAGE
 ```
+
+如果是同时删除多个文件（多于 1 个），直接忽略不存在的文件，不存在的文件按删除成功处理。
