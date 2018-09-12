@@ -17,7 +17,7 @@ Name  | Description
 ### Response (if not found)
 
 ```
-404 Forbidden
+404 Not Found
 
 ERROR-MESSAGE
 ```
